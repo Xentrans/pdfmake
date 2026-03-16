@@ -1,5 +1,8 @@
 {
-  "name": "pdfmake",
+  "name": "@xentrans/pdfmake",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "version": "0.3.6",
   "description": "Client/server side PDF printing in pure JavaScript",
   "main": "js/index.js",
